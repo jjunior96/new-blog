@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.0",
-    "@babel/preset-typescript": "^7.28.5",
+    "@babel/preset-typescript": "^7.29.17",
     "@storybook/addon-essentials": "8.1.11",
     "@testing-library/jest-dom": "^6.9.1",
     "@storybook/react": "10.6.7",
